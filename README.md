@@ -3,7 +3,7 @@
 Site simples com os comandos de Git que mais usei durante o curso de Git e GitHub do CEFET-MG.
 
 ## 🌐 Site publicado
-Em breve.
+[alisson-h.github.io/ProjetoFinal](https://alisson-h.github.io/ProjetoFinal/)
 
 ## 📌 Sobre o projeto
 A ideia foi juntar, num lugar só, o básico que eu precisei no dia a dia do curso:
